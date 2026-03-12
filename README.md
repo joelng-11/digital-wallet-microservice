@@ -91,7 +91,7 @@ The application uses H2 In-Memory Database.
 
 ### Tables
 
-#### users Table
+#### 'users' Table
  - Stores user account information and wallet balances.
 
 ```sql
@@ -112,7 +112,7 @@ CREATE TABLE users (
 | `balance` | DECIMAL(19,2) | NOT NULL | Current wallet balance (in MYR) |
 | `version` | BIGINT | NOT NULL | Optimistic locking version for concurrent updates (to prevent race condition during transactions) |
 
-#### transactions Table
+#### 'transactions' Table
  - Stores users' transaction history for auditing.
 
 ```sql
